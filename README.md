@@ -2,7 +2,7 @@
 ```markdown
 # Just Zommies
 
-Koi Games tarafından geliştirilen, yandan kaydırmalı ve sıra tabanlı zombi temalı bir RPG.
+KoiGames tarafından geliştirilen, yandan kaydırmalı ve sıra tabanlı zombi temalı bir RPG.
 
 ## Oyun Hakkında
 Oyuncu, zombilerle dolu bir dünyada ilerler ve sıra tabanlı savaşlarla hayatta kalmaya çalışır.
